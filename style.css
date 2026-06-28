@@ -1,0 +1,118 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    background:#fff;
+}
+
+.container{
+    width:650px;
+    text-align:center;
+}
+
+.loogg{
+    margin-top: 18px;
+    margin-bottom:10px;
+}
+
+h1{
+    font-size:43px;
+    font-weight:200;
+    color:#969696;
+    margin-bottom:15px;
+}
+
+h1 span{
+    color:#151f29;
+    font-weight:700;
+}
+
+.subtitle{
+    font-size:20px;
+    color:#151f29;
+    margin-bottom:20px;
+}
+
+.insert{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:20px;
+}
+
+.insert input{
+    width:420px;
+    height:55px;
+    border:1px solid #c2d3ff;
+    border-radius:30px;
+    padding-left:25px;
+    font-size:16px;
+}
+
+.insert input::placeholder{
+    color:#c2d3ff;
+}
+
+.insert button{
+    width:180px;
+    height:55px;
+    border:none;
+    border-radius:30px;
+    background:#4f7df3;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    box-shadow:0 8px 15px rgba(79,125,243,.3);
+}
+
+.insert button:hover{
+    background:#6b8df5;
+}
+
+.dash{
+    width:90%;
+    margin-bottom:10px;
+}
+
+footer div{
+    display:flex;
+    justify-content:center;
+    gap:15px;
+    margin-bottom:10px;
+}
+
+footer a{
+    width:40px;
+    height:40px;
+    border:1px solid #dfe3ea;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+footer a img{
+    width:18px;
+}
+
+footer a:hover{
+    background:#4f7df3;
+}
+
+footer a:hover img{
+    filter:brightness(0) invert(1);
+}
+
+.copyright{
+    color:#969696;
+    font-size:10px;
+}
